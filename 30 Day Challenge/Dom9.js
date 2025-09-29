@@ -41,6 +41,8 @@ document.body.appendChild(newCreateElement);
 
 const newLI = document.createElement("li");
 newLI.appendChild(document.createTextNode("East Champaran"));
+const de = document.querySelector("ul");
+console.log(de,"de")
 document.querySelector("ul").appendChild(newLI);
 newLI.style.padding = "10px";
 newLI.style.margin = "5px";
@@ -49,8 +51,11 @@ newLI.style.backgroundColor = "blue";
 //Activity 3 : Removing Elements
 
 //Task 5 : Select an Html element and Remove it from the dom
+const ff = document.getElementsByTagName("li")
+console.log(typeof Array.from(ff), "ff")
+console.log(typeof ff, "ff");
 
-document.querySelector("li:nth-child(3)").remove();
+document.querySelector("li:nth-child(1)").remove();
 
 //Task 6 : Remove the last child of specific HTML element
 
@@ -88,6 +93,7 @@ console.log(allListItem[0].style);
 //Task 9 :Add a click event listener to a button that changes the text content of a paragraph
 const d = document.getElementById("button");
 const para = document.getElementById("para");
+console.log(getComputedStyle(para), "para");
 d.addEventListener("click", () => {
   para.innerHTML = "I am good bhai";
 });

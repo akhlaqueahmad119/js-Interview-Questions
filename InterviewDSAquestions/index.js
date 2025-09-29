@@ -219,7 +219,6 @@
 // function num(a) {
 //   // if(a <10) return a
 //   let newStr = a.toString();
-//   if (newStr.length === 1) return a;
 //   let newNum = 0;
 //   newStr.split("");
 //   for (let element of newStr) {

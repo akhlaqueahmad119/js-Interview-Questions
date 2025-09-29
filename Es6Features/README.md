@@ -2,11 +2,13 @@ ES6 (ECMAScript 2015) introduced many powerful features to JavaScript. Here's an
 
 1. let and const
 2. Arrow Function
-Shorter syntax for writing functions. They don't have their own this or arguments bindings.
+   Shorter syntax for writing functions. They don't have their own this or arguments bindings.
 
 3. Template Literals
 4. Default Parameters
 5. Destructuring Assignment
+   Extract values from arrays or objects into variables.
+
 6. Spread Operator
 7. Rest Parameters
 8. Classes

@@ -1,3 +1,24 @@
+// function memoizedFactorial() {
+//   let cache = {};
+//   function factorial(num) {
+//     if (num === 0 || num === 1) return 1;
+//     if (cache[num]) return cache[num];
+//     cache[num] = num * factorial(num - 1);
+//     return cache[num];
+//   }
+//   return factorial;
+// }
+
+// const factorialMemo = memoizedFactorial();
+
+// console.log(factorialMemo(5));
+// console.log(factorialMemo(5));
+// console.log(factorialMemo(4));
+// console.log(factorialMemo(4));
+// console.log(factorialMemo(5));
+// console.log(factorialMemo(4));
+// console.log(factorialMemo(3));
+
 // function factorial(num) {
 //   if (num === 1) return 1;
 //   return factorial(num - 1) * num;
@@ -37,20 +58,31 @@
 
 // console.log(obj);
 
-function memoising() {
-  let obj = {}
-  return function factorial(num) {
-    console.log(obj,"obj")
-    if (num === 0 || num === 1) return 1
-    if (obj[num]) return obj[num]
-    
-    const r = num*factorial(num-1)
-    obj[num] = r;
-    return r;
-  }
-}
+// function memoising() {
+//   let obj = {}
+//   return function factorial(num) {
+//     console.log(obj,"obj")
+//     if (num === 0 || num === 1) return 1
+//     if (obj[num]) return obj[num]
 
-const data = memoising()
-console.log(data(5))
-console.log(data(5));
+//     const r = num*factorial(num-1)
+//     obj[num] = r;
+//     return r;
+//   }
+// }
+
+// const data = memoising()
+// console.log(data(5))
+// console.log(data(5));
+// const fun = () => {
+//   console.log(this);
+// };
+// fun(2);
+
+// let obj = {
+//   name: "shamshad",
+
+// }
+
+// console.log(obj.fun)
 

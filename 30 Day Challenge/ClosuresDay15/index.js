@@ -20,6 +20,17 @@
 //Task 2 :Create a closure that maintains a
 // private counter, Implement functions to increment and
 // get the current value of the counter.
+function outer() {
+  let count = 0;
+  return {
+    incr: () => count + 1,
+    curre : () => count
+  }
+}
+console.log(outer().incr())
+console.log(outer().curre())
+
+
 
 // function closure() {
 //   let count = 0;
